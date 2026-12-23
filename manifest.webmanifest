@@ -1,0 +1,14 @@
+{
+  "name": "모여 · 팀플 회의 매니저",
+  "short_name": "모여",
+  "description": "대학생 팀플 회의를 회차별로 기록하고, 할 일과 역할을 정하고, 카톡으로 공유하는 서비스",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#141414",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
